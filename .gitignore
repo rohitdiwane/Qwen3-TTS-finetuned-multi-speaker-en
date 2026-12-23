@@ -1,0 +1,8 @@
+*.wav
+*.jsonl
+*.tar.gz
+output*/
+LibriTTS_R/
+__pycache__/
+*.pem
+.env
